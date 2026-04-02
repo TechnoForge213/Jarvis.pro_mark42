@@ -1,0 +1,51 @@
+# asyncio
+# pyttsx3
+# # json
+# psutil
+# # subprocess
+# datetime
+# # os
+# # platform
+# requests
+# speechrecognition
+# # webbrowser
+# random
+# time
+# schedule
+# pathlib
+# threadin
+# sqlite3
+# pyautogui
+# pyperclip
+# selenium
+# sys
+# subprocess
+# typing
+# sqlite3
+# logging
+# threading
+# pickle
+# hashlib
+# shutil
+# pyaudio
+
+pyttsx3
+psutil
+requests
+speechrecognition
+schedule
+pyautogui
+pyperclip
+selenium
+pyaudio
+beautifulsoup4
+sympy
+pillow
+pypdf
+python-dotenv
+openai
+httpx
+fastapi
+uvicorn[standard]
+rich
+textual
